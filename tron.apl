@@ -1,5 +1,6 @@
 1  D = 0 : D2 = 2
 3  home
+4  input "SELECT SPEED FROM 1 TO 255 " ; SP : SPEED= SP
 5  let X = 10 : let Y = 12
 6  let X2 = 30 : let Y = 12
 7  dim P1 ( 40 , 24 )
@@ -15,8 +16,6 @@
 55  if X < 1 or Y < 1 or X > 39 or Y > 23 then goto 500
 60  htab X
 70  vtab Y
-74  for S = 1 to 100
-75  next S
 77  if P1 ( X , Y ) = 1 then goto 500
 80  print "\u0436"
 85  P1 ( X , Y ) = 1
